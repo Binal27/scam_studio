@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated files
+outputs/*
+!outputs/.gitkeep
+
+samples/*
+!samples/.gitkeep
+
+# Temporary files
+*.tmp
+*.log
+*.mp3
+*.wav
+*.mp4
+*.srt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+.coverage
+htmlcov/
