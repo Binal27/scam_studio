@@ -14,7 +14,7 @@ SAMPLE_DIR = BASE_DIR / os.getenv("SAMPLE_DIR", "samples")
 
 APP_NAME = os.getenv("APP_NAME", "EnfoldAI Scam Studio")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 
 VIDEO_WIDTH = int(os.getenv("VIDEO_WIDTH", "720"))
@@ -97,3 +97,4 @@ ALLOWED_ICONS = {
     "file-warning", "check-circle", "headphones", "landmark", "users",
     "hand", "clock", "qr-code",
 }
+
