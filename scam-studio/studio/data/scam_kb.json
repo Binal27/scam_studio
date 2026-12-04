@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "scams": [
+    {
+      "id": "account_blocked",
+      "name": "Account or KYC blocked message",
+      "signals": ["account will be blocked", "KYC expired", "update PAN immediately", "suspend your account"],
+      "warning_signs": ["Urgent deadline or threat of account suspension", "Asks you to open an unfamiliar link", "Requests OTP, PIN, CVV or banking details"],
+      "safe_action": "Do not open the link or share OTP/PIN. Contact your bank using the number on its official website or card."
+    },
+    {
+      "id": "digital_arrest",
+      "name": "Impersonation / digital-arrest threat",
+      "signals": ["digital arrest", "police case on video call", "money transfer for verification", "keep this call secret"],
+      "warning_signs": ["Caller claims to be police or an agency and threatens immediate arrest", "Demands money or secrecy", "Pressures you to stay on a video call"],
+      "safe_action": "End the call. Do not transfer money. Verify independently with the relevant official agency."
+    },
+    {
+      "id": "upi_collect",
+      "name": "UPI collect-request scam",
+      "signals": ["approve collect request", "receive money by entering UPI PIN", "scan QR to receive refund"],
+      "warning_signs": ["You are asked to enter your UPI PIN to receive money", "A QR code is presented as a way to receive a payment", "The sender creates urgency or asks you to approve an unexpected request"],
+      "safe_action": "Do not approve an unexpected collect request or enter your UPI PIN to receive money. Check your payment app directly."
+    },
+    {
+      "id": "job_fee",
+      "name": "Fake job or task scam",
+      "signals": ["registration fee for job", "pay to unlock tasks", "guaranteed daily income", "deposit to withdraw earnings"],
+      "warning_signs": ["Payment demanded before a job or task is verified", "Guaranteed high earnings for little work", "More deposits are demanded to release a balance"],
+      "safe_action": "Do not pay to unlock work or withdraw earnings. Verify the employer through independently found official channels."
+    },
+    {
+      "id": "delivery_refund",
+      "name": "Delivery or refund impersonation",
+      "signals": ["parcel held", "pay small redelivery fee", "refund QR code", "delivery address update link"],
+      "warning_signs": ["Unexpected parcel or refund message", "A link asks for payment or personal details", "A small fee is used to create urgency"],
+      "safe_action": "Check the order in the official shopping or courier app. Do not use the message link."
+    },
+    {
+      "id": "investment",
+      "name": "Investment / trading scam",
+      "signals": ["guaranteed returns", "exclusive trading group", "double your money", "pay tax to withdraw"],
+      "warning_signs": ["Returns are promised as guaranteed", "Pressure to move money into an unfamiliar app or group", "Extra fees are demanded before withdrawals"],
+      "safe_action": "Pause payments and verify the entity with the relevant regulator using independently sourced details."
+    }
+  ],
+  "general_warning_signs": [
+    "Unexpected contact asking for money or sensitive information",
+    "Pressure to act immediately or keep the conversation secret",
+    "Requests for OTP, PIN, CVV, passwords or remote access",
+    "Links, QR codes or attachments from unknown senders"
+  ],
+  "official_help": {
+    "cybercrime_phone": "1930",
+    "cybercrime_portal": "https://cybercrime.gov.in",
+    "chakshu_portal": "https://sancharsaathi.gov.in"
+  }
+}
